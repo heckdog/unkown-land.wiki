@@ -1,0 +1,17 @@
+# Version History
+Unkownland gets regular big updates around once a week, sometimes earlier or later. As of current, here are the changes found in each version
+
+## Version 0.1.X
+The original. Had one quest and the intro. Nothing else.
+
+## Version 0.2.X
+Refactored the player into an object. Saving introduced.
+
+## Version 0.3.X
+I forgot what happened in this version to be completely honest
+
+## Version 0.4.X
+The shop was added. You can now buy/sell items, monsters drop money, and a new quest was added. Not much else.
+
+## Version 0.5.X
+Inventory features. You can now actually use what you're buying and selling. This update is, at the time of writing, still in development.
