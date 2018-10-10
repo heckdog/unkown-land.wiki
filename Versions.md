@@ -14,4 +14,7 @@ I forgot what happened in this version to be completely honest
 The shop was added. You can now buy/sell items, monsters drop money, and a new quest was added. Not much else.
 
 ## Version 0.5.X
-Inventory features. You can now actually use what you're buying and selling. This update is, at the time of writing, still in development.
+* Inventory features. 
+* You can now actually use what you're buying and selling. 
+* Health Items and Weapons are usable and equipable, respectively.
+* This update is, at the time of writing, still in development.
