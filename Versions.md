@@ -8,7 +8,7 @@ The original. Had one quest and the intro. Nothing else.
 Refactored the player into an object. Saving introduced.
 
 ## Version 0.3.X
-I forgot what happened in this version to be completely honest
+Massive saving bug fix plus typo fixes. Pretty boring update on the front end.
 
 ## Version 0.4.X
 The shop was added. You can now buy/sell items, monsters drop money, and a new quest was added. Not much else.
