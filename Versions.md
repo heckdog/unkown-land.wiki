@@ -17,5 +17,8 @@ The shop was added. You can now buy/sell items, monsters drop money, and a new q
 * Inventory features. 
 * You can now actually use what you're buying and selling. 
 * Health Items and Weapons are usable and equipable, respectively.
-Full change log is available on Pull request #40 or something
+Full change log is available on Pull request #39
+The latest stable version for this is v0.5.4
+
+
 
