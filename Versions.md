@@ -20,5 +20,11 @@ The shop was added. You can now buy/sell items, monsters drop money, and a new q
 Full change log is available on Pull request #39
 The latest stable version for this is v0.5.4
 
+## Version 0.6.X
+World Building update! This includes
+* new saving system
+* worlds and world menu
+* a lot of bug fixes
+Latest Stable Version is 0.6.1
 
 
