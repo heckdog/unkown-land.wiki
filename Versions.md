@@ -25,6 +25,11 @@ World Building update! This includes
 * new saving system
 * worlds and world menu
 * a lot of bug fixes
-Latest Stable Version is 0.6.1
+* new loading system
+* saving isnt as dumb
+* NEW SUBCLASSES FOR ENEMIES!!!
+* Special can actually do crap now (but its not implemented yet)
+* new quest
+Latest Stable Version is 0.6.2
 
 
