@@ -30,6 +30,28 @@ World Building update! This includes
 * NEW SUBCLASSES FOR ENEMIES!!!
 * Special can actually do crap now (but its not implemented yet)
 * new quest
-Latest Stable Version is 0.6.2
+Latest Stable Version is 0.6.2 (Build 193)
+
+## Version 0.7.X **WIP**
+THE LORE UPDATE:
+* Adds new boss battles:
+   - Ryan, Consumer of Cosmos
+* Dragon and Pheonix bosses deprecated.
+* Specials do things now. They can win battles in unique ways. It's kind of similar to Undertale's ACT menu.
+* New Town
+   - Topshelf, realm of the LongBois
+   - soon to be more
+* Factions!
+   - The LongBois (most developed story)
+   - The FatBois
+   - The Weeaboos (not implemented)
+   - soon more! joining different factions changes relations with other groups plus the sell prices you get for certain items.
+* theres some guy speaking irish to me
+* secret boss getting reworked
+* added options menu to worlds
+* added wait()s after dialog so you actually have a chance to read it
+
+__Current Version: 0.7.0__ (Build 227)
+NOT YET TESTED!! UNBALANCED STILL! DO NOT PLAY YET
 
 
