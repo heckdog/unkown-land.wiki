@@ -54,6 +54,6 @@ THE LORE UPDATE:
 * Quest items can only be used in battles now.
 
 __Current Version: 0.7.1__ (Build 248)
-NOT YET TESTED!! UNBALANCED STILL! DO NOT PLAY YET
+Play at your own risk. It's only partially tested.
 
 
