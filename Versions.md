@@ -51,7 +51,7 @@ THE LORE UPDATE:
 * added options menu to worlds
 * added wait()s after dialog so you actually have a chance to read it
 
-__Current Version: 0.7.0__ (Build 227)
+__Current Version: 0.7.1__ (Build 248)
 NOT YET TESTED!! UNBALANCED STILL! DO NOT PLAY YET
 
 
