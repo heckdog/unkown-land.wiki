@@ -1,5 +1,5 @@
 # Version History
-Unkownland gets regular big updates around once a week, sometimes earlier or later. As of current, here are the changes found in each version
+Unkownland gets regular big updates around once ~~a week~~ every 2 weeks, sometimes ~~earlier or~~ later depending on what it is. As of current, here are the changes found in each version
 
 ## Version 0.1.X
 The original. Had one quest and the intro. Nothing else.
