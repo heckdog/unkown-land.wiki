@@ -34,6 +34,7 @@ Latest Stable Version is 0.6.2 (Build 193)
 
 ## Version 0.7.X **WIP**
 THE LORE UPDATE:
+* **ENTIRELY REWORKED BATTLE SYSTEM!!** You can battle multiple enemies at once!
 * Adds new boss battles:
    - Ryan, Consumer of Cosmos
 * Dragon and Pheonix bosses deprecated.
@@ -49,7 +50,8 @@ THE LORE UPDATE:
 * theres some guy speaking irish to me
 * secret boss getting reworked
 * added options menu to worlds
-* added wait()s after dialog so you actually have a chance to read it
+* added wait()s after dialog so you actually have a chance to read it\
+* Quest items can only be used in battles now.
 
 __Current Version: 0.7.1__ (Build 248)
 NOT YET TESTED!! UNBALANCED STILL! DO NOT PLAY YET
