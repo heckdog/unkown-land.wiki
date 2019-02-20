@@ -53,7 +53,17 @@ THE LORE UPDATE:
 * added wait()s after dialog so you actually have a chance to read it\
 * Quest items can only be used in battles now.
 
-__Current Version: 0.7.1__ (Build 248)
-Play at your own risk. It's only partially tested.
+# Version 0.7.2 (Build 266)
+* started recording much more detailed change logs.
+* improved INFO screen slightly
+* fixed crash on select() failing
+* made inventory betterer
+* cancel actually works in battles
+* fixed equiping weapons causing the game to crash
+* removed redundant text
+
+__Current Version: 0.7.2__ (Build 266)
+
+**STATUS:** Pretty Stable. Again, if any bugs, report on Issues.
 
 
