@@ -1,19 +1,19 @@
 # Version History
 Unkownland gets regular big updates around once ~~a week~~ every 2 weeks, sometimes ~~earlier or~~ later depending on what it is. As of current, here are the changes found in each version
 
-## Version 0.1.X
+### Version 0.1.X
 The original. Had one quest and the intro. Nothing else.
 
-## Version 0.2.X
+### Version 0.2.X
 Refactored the player into an object. Saving introduced.
 
-## Version 0.3.X
+### Version 0.3.X
 Massive saving bug fix plus typo fixes. Pretty boring update on the front end.
 
-## Version 0.4.X
+### Version 0.4.X
 The shop was added. You can now buy/sell items, monsters drop money, and a new quest was added. Not much else.
 
-## Version 0.5.X
+### Version 0.5.X
 * Inventory features. 
 * You can now actually use what you're buying and selling. 
 * Health Items and Weapons are usable and equipable, respectively.
@@ -58,6 +58,7 @@ THE CONTENT UPDATE
 * Added Ptonio, a wizard-cowboy city
 * Added an actual questline - Mel
 * Added Help Page
+* made the intro sequence more like a tutorial. The player object now is made soon after u type ur name rather than after getting quests and stuff.
 
 # Current: Version 0.7.2 (Build 266)
 * started recording much more detailed change logs.
