@@ -32,8 +32,8 @@ World Building update! This includes
 * new quest
 Latest Stable Version is 0.6.2 (Build 193)
 
-## Version 0.7.X **WIP**
-THE LORE UPDATE:
+## Version 0.7.X
+THE ~~LORE~~ SYSYEMS UPDATE:
 * **ENTIRELY REWORKED BATTLE SYSTEM!!** You can battle multiple enemies at once!
 * Adds new boss battles:
    - Ryan, Consumer of Cosmos
@@ -50,10 +50,16 @@ THE LORE UPDATE:
 * theres some guy speaking irish to me
 * secret boss getting reworked
 * added options menu to worlds
-* added wait()s after dialog so you actually have a chance to read it\
+* added sleep()s after dialog so you actually have a chance to read it\
 * Quest items can only be used in battles now.
 
-# Version 0.7.2 (Build 266)
+## Version 0.8.X
+THE CONTENT UPDATE
+* Added Ptonio, a wizard-cowboy city
+* Added an actual questline - Mel
+* Added Help Page
+
+# Current: Version 0.7.2 (Build 266)
 * started recording much more detailed change logs.
 * improved INFO screen slightly
 * fixed crash on select() failing
@@ -62,8 +68,8 @@ THE LORE UPDATE:
 * fixed equiping weapons causing the game to crash
 * removed redundant text
 
-__Current Version: 0.7.2__ (Build 266)
-
 **STATUS:** Pretty Stable. Again, if any bugs, report on Issues.
+
+
 
 
