@@ -60,6 +60,19 @@ THE CONTENT UPDATE
 * Added Help Page
 * made the intro sequence more like a tutorial. The player object now is made soon after u type ur name rather than after getting quests and stuff.
 
+### Version 0.8.1 
+_"the settings update"_
+* save settings function
+* save function in main now can save settings.
+* settings are held in essentials.py
+* settings no longer appear in the saves list
+* you can now load settings (duh, if you can save em you should be able to load)
+* settings option in menu
+* settings are global for every user in a game.
+overall just a good update and futureproofing
+
+
+
 # Current: Version 0.7.2 (Build 266)
 * started recording much more detailed change logs.
 * improved INFO screen slightly
