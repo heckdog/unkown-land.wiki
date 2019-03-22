@@ -53,6 +53,15 @@ THE ~~LORE~~ SYSYEMS UPDATE:
 * added sleep()s after dialog so you actually have a chance to read it\
 * Quest items can only be used in battles now.
 
+### Version 0.7.2
+* started recording much more detailed change logs.
+* improved INFO screen slightly
+* fixed crash on select() failing
+* made inventory betterer
+* cancel actually works in battles
+* fixed equiping weapons causing the game to crash
+* removed redundant text
+
 ## Version 0.8.X
 THE CONTENT UPDATE
 * Added Ptonio, a wizard-cowboy city
@@ -74,13 +83,6 @@ overall just a good update and futureproofing
 
 
 # Current: Version 0.7.2 (Build 266)
-* started recording much more detailed change logs.
-* improved INFO screen slightly
-* fixed crash on select() failing
-* made inventory betterer
-* cancel actually works in battles
-* fixed equiping weapons causing the game to crash
-* removed redundant text
 
 **STATUS:** Pretty Stable. Again, if any bugs, report on Issues.
 
