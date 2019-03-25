@@ -82,7 +82,7 @@ overall just a good update and futureproofing
 
 
 
-# Current: Version 0.7.2 (Build 266)
+# Current: Version 0.8.1 (Build 318)
 
 **STATUS:** Pretty Stable. Again, if any bugs, report on Issues.
 
