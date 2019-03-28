@@ -81,8 +81,10 @@ _"the settings update"_
 overall just a good update and futureproofing
 
 
+### Version 0.8.2
+* Ptonio Quest hotfix
 
-# Current: Version 0.8.1 (Build 318)
+# Current: Version 0.8.2 (Build 318)
 
 **STATUS:** Pretty Stable. Again, if any bugs, report on Issues.
 
