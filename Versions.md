@@ -84,7 +84,7 @@ overall just a good update and futureproofing
 ### Version 0.8.2
 * Ptonio Quest hotfix
 
-###Version 0.8.3
+### Version 0.8.3
 Dialog Fixes and formatting
 * replaced all of the print/sleeps with talk, so all dialog should be skippable.
 * mild formatting fix for INFO
