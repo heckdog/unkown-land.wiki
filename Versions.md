@@ -84,11 +84,20 @@ overall just a good update and futureproofing
 ### Version 0.8.2
 * Ptonio Quest hotfix
 
-### Version 0.8.3
+### ~~Version 0.8.3~~ (version does not exist anymore, moved to 0.9.0)
 Dialog Fixes and formatting
 * replaced all of the print/sleeps with talk, so all dialog should be skippable.
 * mild formatting fix for INFO
 * ??? [mysterious thing for 0.9.0]
+
+## Version 0.9.0 (**WIP**)
+* added actual dialog for the Evaluator once you are tall enough to become a longboi
+* removed extra spacing when using [ENTER] dialog mode
+* added Hemlick fight on bulletin board
+* pest-control quest on bulletin board
+* nice cycling menu for bulletin board quests, easy to scale (it uses a dict)
+* removed ability to repeat quests on bulletin board
+* added pest control battle
 
 # Current: Version 0.8.2 (Build 318)
 
