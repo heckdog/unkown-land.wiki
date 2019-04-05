@@ -98,6 +98,11 @@ Dialog Fixes and formatting
 * nice cycling menu for bulletin board quests, easy to scale (it uses a dict)
 * removed ability to repeat quests on bulletin board
 * added pest control battle
+(4/5/19 Build) - 327
+* fixed a dialog bug in steve's tutorial fight
+* added le funny death messages
+* removed deprecated developer battle
+* formatted info... again
 
 # Current: Version 0.8.2 (Build 318)
 
