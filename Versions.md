@@ -105,10 +105,21 @@ Dialog Fixes and formatting
 * removed deprecated developer battle
 * formatted info... again
 
+(4/8/19 Build) - 345
+* removed test world
+* added a dump that u can search thru. rn only has one result, and its getting hurt...
+* added "hurt dialog"
+* turned a few more print()s into talk()s. esp in towns.
+* made choosing things into its own function. placed it into essentials for frther use.
+* more formatting here and there
+
 # Current: Version 0.8.2 (Build 318)
 
 **STATUS:** Pretty Stable. Again, if any bugs, report on Issues.
 
+# Development: Version 0.9.0 (Build 345)
+
+**STATUS:** Largely untested, expect bugs. Many easy to detect crashes have been resolved. Only a matter of playtesting now
 
 
 
