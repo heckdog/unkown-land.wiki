@@ -113,19 +113,23 @@ Dialog Fixes and formatting
 * made choosing things into its own function. placed it into essentials for frther use.
 * more formatting here and there
 
-Version 0.9.0 (4/9/19 Build) - 347
+(4/9/19 Build) - 347
 * removed .lower() from choose(), now can take both uppercase and lowercase answers
 * added bulletin to Ptonio + 1 quest
 * begining to make all choices use choose() instead of a gay and error prone input() and if/elif loop
 * can now beat up little timmy
 
+(4/11/2019 Build) - 348
+* added more "hurt" dialog
+* added money to be found at the dump
+
 # Current Version: 0.8.2 (Build 318)
 
 **STATUS:** Pretty Stable. Again, if any bugs, report on Issues.
 
-# Development Version: 0.9.0 (Build 347)
+# Development Version: 0.9.0 (Build 348)
 
-**STATUS:** Largely untested, expect bugs. Many easy to detect crashes have been resolved. Only a matter of playtesting now
+**STATUS:** Largely untested, expect bugs. Many easy to detect crashes have been resolved. Only a matter of playtesting now. Due to the sporadic nature of my development recently, things will probably break
 
 
 
